@@ -1,0 +1,169 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Time-Locked Savings Vault Design System
+Fintech-inspired with blue-purple gradients and modern aesthetics
+*/
+
+@layer base {
+  :root {
+    /* Background System */
+    --background: 225 15% 98%;
+    --background-secondary: 220 13% 95%;
+    --foreground: 225 25% 15%;
+
+    /* Card System */
+    --card: 0 0% 100%;
+    --card-foreground: 225 25% 15%;
+    --card-border: 220 13% 91%;
+
+    /* Popover System */
+    --popover: 0 0% 100%;
+    --popover-foreground: 225 25% 15%;
+
+    /* Primary Brand Colors - Blue to Purple Gradient */
+    --primary: 245 75% 65%;
+    --primary-foreground: 0 0% 100%;
+    --primary-variant: 265 75% 70%;
+    
+    /* Secondary Colors */
+    --secondary: 220 13% 95%;
+    --secondary-foreground: 225 25% 25%;
+
+    /* Muted Colors */
+    --muted: 220 13% 95%;
+    --muted-foreground: 225 10% 50%;
+
+    /* Accent Colors */
+    --accent: 220 13% 95%;
+    --accent-foreground: 225 25% 25%;
+
+    /* Status Colors */
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Functional Colors */
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 245 75% 65%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(245 75% 65%), hsl(265 75% 70%));
+    --gradient-success: linear-gradient(135deg, hsl(142 71% 45%), hsl(142 71% 55%));
+    --gradient-warning: linear-gradient(135deg, hsl(38 92% 50%), hsl(48 92% 60%));
+    --gradient-subtle: linear-gradient(135deg, hsl(225 15% 98%), hsl(220 13% 95%));
+
+    /* Shadows */
+    --shadow-vault: 0 4px 20px -4px hsl(245 75% 65% / 0.15);
+    --shadow-elegant: 0 10px 30px -10px hsl(225 25% 15% / 0.1);
+    --shadow-glow: 0 0 40px hsl(245 75% 65% / 0.2);
+
+    --radius: 0.5rem;
+
+    /* Sidebar System */
+    --sidebar-width: 280px;
+    --sidebar-collapsed: 70px;
+    --sidebar-bg: 225 25% 15%;
+    --sidebar-text: 225 15% 85%;
+    --sidebar-border: 225 25% 20%;
+
+    /* Additional Status Colors */
+    --info: 217 91% 60%;
+    --info-foreground: 0 0% 100%;
+
+    /* Enhanced Gradients */
+    --gradient-sidebar: linear-gradient(180deg, hsl(225 25% 15%), hsl(225 25% 12%));
+    --gradient-card-hover: linear-gradient(135deg, hsl(225 15% 98%), hsl(220 20% 96%));
+
+    /* Enhanced Shadows */
+    --shadow-sidebar: 4px 0 20px -4px hsl(225 25% 15% / 0.3);
+    --shadow-card-hover: 0 8px 25px -8px hsl(225 25% 15% / 0.15);
+
+    /* Transitions */
+    --transition-sidebar: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-smooth: all 0.2s ease;
+
+    /* Spacing System */
+    --spacing-sidebar: 20px;
+  }
+
+  .dark {
+    /* Background System - Dark */
+    --background: 225 25% 8%;
+    --background-secondary: 225 25% 12%;
+    --foreground: 225 15% 95%;
+
+    /* Card System - Dark */
+    --card: 225 25% 10%;
+    --card-foreground: 225 15% 95%;
+    --card-border: 225 25% 15%;
+
+    /* Popover System - Dark */
+    --popover: 225 25% 10%;
+    --popover-foreground: 225 15% 95%;
+
+    /* Primary Brand Colors - Dark Mode */
+    --primary: 245 75% 70%;
+    --primary-foreground: 225 25% 8%;
+    --primary-variant: 265 75% 75%;
+
+    /* Secondary Colors - Dark */
+    --secondary: 225 25% 15%;
+    --secondary-foreground: 225 15% 90%;
+
+    /* Muted Colors - Dark */
+    --muted: 225 25% 15%;
+    --muted-foreground: 225 10% 60%;
+
+    /* Accent Colors - Dark */
+    --accent: 225 25% 15%;
+    --accent-foreground: 225 15% 90%;
+
+    /* Status Colors - Dark */
+    --success: 142 71% 50%;
+    --success-foreground: 225 25% 8%;
+    --warning: 38 92% 55%;
+    --warning-foreground: 225 25% 8%;
+    --destructive: 0 84% 65%;
+    --destructive-foreground: 225 25% 8%;
+
+    /* Functional Colors - Dark */
+    --border: 225 25% 15%;
+    --input: 225 25% 15%;
+    --ring: 245 75% 70%;
+
+    /* Gradients - Dark Mode Enhanced */
+    --gradient-primary: linear-gradient(135deg, hsl(245 75% 70%), hsl(265 75% 75%));
+    --gradient-success: linear-gradient(135deg, hsl(142 71% 50%), hsl(142 71% 60%));
+    --gradient-warning: linear-gradient(135deg, hsl(38 92% 55%), hsl(48 92% 65%));
+    --gradient-subtle: linear-gradient(135deg, hsl(225 25% 8%), hsl(225 25% 12%));
+
+    /* Shadows - Dark Mode Enhanced */
+    --shadow-vault: 0 4px 20px -4px hsl(245 75% 70% / 0.25);
+    --shadow-elegant: 0 10px 30px -10px hsl(0 0% 0% / 0.3);
+    --shadow-glow: 0 0 40px hsl(245 75% 70% / 0.3);
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
